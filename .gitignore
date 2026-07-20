@@ -1,38 +1,49 @@
-# Target directory (Maven build output)
+# ==========================================
+# ShopSphere E-Commerce System - Git Ignore
+# ==========================================
+
+# 1. Build & Compilation Outputs
 target/
-
-# Compiled Java class files
+out/
+bin/
 *.class
+*.war
+*.ear
+*.jar
 
-# Log files
-*.log
-logs/
-
-# Portable Maven Installation
+# 2. Portable Maven Installation
 apache-maven-3.9.6/
 
-# Database configuration secrets
+# 3. Database Credentials & Secret Files
 src/main/resources/db.properties
 
-# IntelliJ IDEA
+# 4. Logs & Temp Files
+*.log
+logs/
+temp/
+tmp/
+*.tmp
+
+# 5. IntelliJ IDEA
 .idea/
 *.iml
 *.iws
 *.ipr
-out/
+*.idea
 
-# Eclipse
+# 6. Eclipse IDE
 .classpath
 .project
 .settings/
 .factorypath
 .apt_generated/
+.metadata/
 
-# VS Code
+# 7. VS Code
 .vscode/
+.history/
 
-.idea/
-
-# OS-specific files
+# 8. Operating System Specific Files
 .DS_Store
 Thumbs.db
+desktop.ini
