@@ -150,6 +150,7 @@ public class DbConnectionManager {
         if (conn == null) {
             return;
         }
+
         Connection transConn = transactionConnection.get();
         // If this is the active transaction connection, do not close it yet
         if (conn == transConn) {
